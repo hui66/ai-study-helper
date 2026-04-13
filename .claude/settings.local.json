@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(poetry init:*)",
+      "Bash(pip3 show:*)",
+      "Bash(pip3 install:*)",
+      "Bash(poetry add:*)",
+      "Bash(npm --version)",
+      "Bash(poetry install:*)",
+      "Bash(npm install:*)",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.10/bin/poetry install:*)",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.10/bin/poetry env:*)",
+      "Read(//usr/local/bin/**)",
+      "Read(//usr/bin/**)",
+      "Bash(python3 -c \"from scraper import fetch_article; print\\('scraper OK'\\)\")",
+      "Bash(python3 -c \"from quiz_generator import generate_quiz; print\\('quiz_generator OK'\\)\")",
+      "Bash(python3 -m pip install fastapi \"uvicorn[standard]\" pydantic requests beautifulsoup4 openai python-dotenv)",
+      "Bash(python3:*)",
+      "Bash(npx vite:*)",
+      "Bash(curl -s http://localhost:8000/docs)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(curl -s -X POST http://localhost:8000/api/generate-quiz -H \"Content-Type: application/json\" -d '{\"url\": \"\"}')",
+      "Bash(curl -s -X POST http://localhost:8000/api/submit-quiz -H \"Content-Type: application/json\" -d '{\"questions\": [{\"question\": \"测试题\", \"options\": [\"A. 选项1\", \"B. 选项2\", \"C. 选项3\", \"D. 选项4\"], \"answer\": \"A\"}], \"answers\": [\"A\"]}')",
+      "Bash(lsof -ti:8000)",
+      "Bash(xargs kill:*)",
+      "Bash(lsof -ti:5173)",
+      "Bash(curl:*)",
+      "Bash(lsof -ti:8000 -ti:5173)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
